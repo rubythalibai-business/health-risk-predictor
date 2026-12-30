@@ -1,6 +1,6 @@
 # Health Risk Predictor + Dokter Virtual
 
-Mini Project Sesi 15 (Python Programming for AI - Batch 8) - Project 4 dari 5 opsi. Memprediksi tingkat risiko kesehatan (rendah/sedang/tinggi) berdasarkan usia, BMI, tekanan darah, dan gula darah, memakai Decision Tree (Sesi 10) - lalu Gemini API (Sesi 13) menjelaskan hasilnya dalam bahasa awam.
+Mini Project Sesi 15 (Python Programming for AI) - Project 4 dari 5 opsi. Memprediksi tingkat risiko kesehatan (rendah/sedang/tinggi) berdasarkan usia, BMI, tekanan darah, dan gula darah, memakai Decision Tree (Sesi 10) - lalu Gemini API (Sesi 13) menjelaskan hasilnya dalam bahasa awam.
 
 Cocok untuk peserta dengan latar belakang: kesehatan, farmasi, sains, atau yang ingin menyentuh LLM.
 
@@ -84,4 +84,4 @@ Untuk keluar dari virtual environment kapan saja, jalankan `deactivate` (sama di
 
 ## Konteks
 
-Bagian dari Sesi 15 - Mini Project: Connecting the Dots, kurikulum Python Programming for AI Batch 8 (rubythalib.ai). Menggabungkan Sesi 6 (SQLite), Sesi 10 (Decision Tree), Sesi 13 (Gemini API), dan Sesi 14 (Streamlit deployment).
+Bagian dari Sesi 15 - Mini Project: Connecting the Dots, kurikulum Python Programming for AI (rubythalib.ai). Menggabungkan Sesi 6 (SQLite), Sesi 10 (Decision Tree), Sesi 13 (Gemini API), dan Sesi 14 (Streamlit deployment).
